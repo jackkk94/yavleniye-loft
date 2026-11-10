@@ -85,7 +85,7 @@ const PRICE_META = {
   //световик
   [CALCULATOR_VIEW_IDS.LIGHT_OPERATOR]: {
     PRICE: {
-      DEFAULT: 5000,
+      DEFAULT: 8000,
       SPECIAL: 900,
     },
     MIN_SPECIAL_HOURS: 9,
